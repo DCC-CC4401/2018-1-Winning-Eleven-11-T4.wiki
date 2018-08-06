@@ -1,8 +1,8 @@
 # Requisitos nuevos tarea 4
 
 ## Requisitos Generales
-- 3\. No se puede crear más de una cuenta en el sistema con el mismo correo
-electrónico
+- 3\. ~~No se puede crear más de una cuenta en el sistema con el mismo correo
+electrónico~~
 - 6\. El sistema debe permitir que personas naturales realicen reservas de espacios.
 - 11\. Las reservas del quincho caducan 24 horas antes de la fecha/hora de inicio del
 préstamo.
