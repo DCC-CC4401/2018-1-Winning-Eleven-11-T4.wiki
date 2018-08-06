@@ -12,7 +12,7 @@ hora antes de la fecha/hora de inicio del préstamo.
 ## Landing page para personas naturales:
 - 19\. Por defecto, la grilla debe mostrar el estado de las reservas y préstamos correspondientes a la semana actual.
 - 20\. El sistema debe permitir al usuario filtrar la grilla por espacio, mostrando solo las reservas y préstamos asociados a los espacios indicados por el usuario.
-- 21\. El sistema debe permitir al usuario avanzar/retroceder de una semana o mes a la vez, tomando en cuenta los filtros definidos por el usuario.
+- 21\. ~~El sistema debe permitir al usuario avanzar/retroceder de una semana o mes a la vez, tomando en cuenta los filtros definidos por el usuario.~~
 - 22\. El sistema debe permitir al usuario seleccionar una o más celdas en la grilla para crear una reserva de un espacio en el horario correspondiente.
 
 ## Perfil del usuario (vista por el dueño del perfil):
@@ -27,8 +27,8 @@ capacidad, texto descriptivo y estado actual (disponible, en préstamo, en
 reparación).
 - 42\. El sistema también debe mostrar un resumen de las fechas en las cuales ha sido
 reservado el espacio, en la forma de una grilla.
-- 43\. El sistema debe permitir al usuario avanzar/retroceder de una semana o mes a
-la vez.
+- 43\. ~~El sistema debe permitir al usuario avanzar/retroceder de una semana o mes a
+la vez.~~
 - 44\. En el caso de personas naturales, el sistema debe permitir al usuario seleccionar
 una o más celdas en la grilla para crear una reserva del espacio en el horario
 correspondiente.
